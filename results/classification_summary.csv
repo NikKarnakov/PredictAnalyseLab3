@@ -1,0 +1,4 @@
+﻿,model,experiment,Accuracy,F1_macro,windows
+0,Time Series Forest,Validation,0.9444,0.9443,72
+1,Time Series Forest,Test,0.8333,0.8266,72
+2,Time Series Forest,Integrated routing,0.8401360544217688,0.8314934698549342,294
